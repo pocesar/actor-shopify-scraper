@@ -1,3 +1,5 @@
+**Monitoring Shopify stores? The [E-commerce Scraping Tool](https://apify.com/apify/e-commerce-scraping-tool) is the best choice.** It gets you product, price, and stock data from any Shopify store, plus Amazon, eBay, and any other e-commerce site, all from one Actor.
+
 ## What does Shopify Scraper do?
 
 Using this tool, you can automate monitoring prices on the most popular solution for building online stores and selling products online. Crawl arbitrary Shopify-powered online stores and extract a list of all products in a structured form, including product title, price, description, etc.
